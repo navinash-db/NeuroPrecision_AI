@@ -12,11 +12,11 @@ tags:
 authors:
   - name: Y. Angeline Gnana Prakasi
     affiliation: 1
-  - name: DB. Navinash
+  - name: D. B. Navinash
     affiliation: 1
   - name: S. Nowfal
     affiliation: 1
-  - name: V. Prasanna Venkatesh
+  - name: K. Prasanna Venkatesh
     affiliation: 1
 affiliations:
   - index: 1
