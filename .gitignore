@@ -1,0 +1,32 @@
+# Models
+*.pt
+
+# Database
+*.db
+
+# Reports
+reports/
+*.pdf
+
+# Uploads
+uploads/
+
+# Large model files
+unet/*.pth
+unet/*.pt
+*.pth
+*.pt
+
+# Dataset
+dataset/
+*.jpg
+*.png
+*.tif
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+venv/
+env/

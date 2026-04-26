@@ -1,0 +1,43 @@
+# NeuroPrecision AI – Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core UI & vision ────────────────────────────────────────────────────
+streamlit>=1.32.0
+ultralytics>=8.3.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+Pillow>=10.2.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ── PDF generation ──────────────────────────────────────────────────────
+reportlab>=4.1.0
+
+# ── PDF reading (text-layer PDFs) ───────────────────────────────────────
+pdfplumber>=0.10.0
+
+# ── PDF → image conversion (for scanned/image-based PDFs) ───────────────
+# Requires poppler to be installed on your OS:
+#   Windows : https://github.com/oschwartz10612/poppler-windows/releases
+#             then add bin/ folder to PATH
+#   Linux   : sudo apt-get install poppler-utils
+#   macOS   : brew install poppler
+pdf2image>=1.17.0
+
+# ── OCR ─────────────────────────────────────────────────────────────────
+# pytesseract is the Python wrapper — Tesseract itself must be installed separately.
+# Download Tesseract installer for Windows:
+#   https://github.com/UB-Mannheim/tesseract/wiki
+# Compatible with Python 3.14+
+pytesseract>=0.3.10
+
+# ── HTTP (MedGemma Colab API calls) ─────────────────────────────────────
+requests>=2.31.0
+
+# ── Environment variables ───────────────────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── API Backend ──────────────────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
